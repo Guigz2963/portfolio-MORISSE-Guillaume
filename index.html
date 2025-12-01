@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio – Guillaume Morisse</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    h1 { font-size: 2.3rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.7rem; margin-top: 2.5rem; }
+    h3 { font-size: 1.2rem; margin-top: 1.2rem; }
+    .group-section {
+      margin-top: 2rem;
+      padding: 1rem 1rem 2rem;
+      border-radius: 1rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Cartes projets */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 0.8rem;
+    }
+    .project-card {
+      padding: 1rem;
+      border-radius: 0.8rem;
+      border: 1px solid rgba(148,163,184,0.35);
+      background: rgba(15, 23, 42, 0.85);
+      transition: 0.15s;
+    }
+    .project-card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    .year-title {
+      font-size: 1.3rem;
+      margin: 1rem 0 0.4rem;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Portfolio – Guillaume Morisse</h1>
+    <p>Bienvenue sur mon portfolio. Sélectionne une année ou une expérience professionnelle pour explorer les projets associés.</p>
+
+    <!-- ============================= -->
+    <!--  GROUPE 1 : BUT GMP          -->
+    <!-- ============================= -->
+    <div class="group-section">
+      <h2>🎓 BUT GMP (1re – 2e – 3e année)</h2>
+      <p>Regroupe l’ensemble de mes travaux académiques réalisés durant les trois années du BUT GMP.</p>
+
+      <!-- 1ère année -->
+      <h3 class="year-title">BUT 1 – Première année</h3>
+      <div class="projects-grid">
+        <a class="project-card" href="projets/but1-projet1.html">
+          <strong>Projet 1 - Première année</strong>
+          <p>Résumé du projet, activité, compétences travaillées…</p>
+        </a>
+
+        <a class="project-card" href="projets/but1-projet2.html">
+          <strong>Projet 2 - Première année</strong>
+          <p>Description brève du document ou projet.</p>
+        </a>
+      </div>
+
+      <!-- 2ème année -->
+      <h3 class="year-title">BUT 2 – Deuxième année</h3>
+      <div class="projects-grid">
+        <a class="project-card" href="projets/but2-projet1.html">
+          <strong>Projet 1 - Deuxième année</strong>
+          <p>Projet technique, dossier, calculs, rapport…</p>
+        </a>
+
+        <a class="project-card" href="projets/but2-projet2.html">
+          <strong>Projet 2 - Deuxième année</strong>
+          <p>Stage, projet tutoré, dossier GMP…</p>
+        </a>
+      </div>
+
+      <!-- 3ème année (alternance) -->
+      <h3 class="year-title">BUT 3 – Troisième année (Alternance)</h3>
+      <div class="projects-grid">
+        <a class="project-card" href="projets/but3-g2metric.html">
+          <strong>Projet Alternance – G2Metric ADF Group</strong>
+          <p>Travaux en métrologie, missions, dossiers, rapports, présentations…</p>
+        </a>
+
+        <a class="project-card" href="projets/but3-projet2.html">
+          <strong>Projet complémentaire BUT3</strong>
+          <p>Étude, analyse ou bilan d’activité réalisé pendant l’alternance.</p>
+        </a>
+      </div>
+    </div>
+
+    <!-- ============================= -->
+    <!--  GROUPE 2 : PROFESSIONNELLE  -->
+    <!-- ============================= -->
+    <div class="group-section">
+      <h2>🏭 Expériences Professionnelles</h2>
+      <p>Regroupe mes stages, alternances et documents professionnels.</p>
+
+      <div class="projects-grid">
+        <a class="project-card" href="projets/stellantis.html">
+          <strong>Stage – Stellantis Sept-Fons</strong>
+          <p>Projet Weisser, CGO, harmonisation outils, amélioration continue.</p>
+        </a>
+
+        <a class="project-card" href="projets/g2metric.html">
+          <strong>Alternance – G2Metric (ADF Groupe)</strong>
+          <p>Travaux en métrologie, scanning, contrôle, dossiers techniques.</p>
+        </a>
+
+        <a class="project-card" href="projets/cv.html">
+          <strong>Dossier CV & Candidatures</strong>
+          <p>CV FR/EN, lettres, dossiers professionnels.</p>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
